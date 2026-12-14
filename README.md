@@ -8,7 +8,7 @@
 
 **A personal AI assistant you can hand real work to.**
 
-Matali is a self-hosted personal assistant with a voice-first HUD that works in your connected apps, runs code in its own sandboxed computer, remembers what matters, works on a schedule while you are away, and asks before any action you have not allowed.
+Matali is an autonomous personal AI assistant that works on your behalf while you stay in command.
 
 <img alt="The Matali HUD in a test conversation: the ring in the centre, live tiles around it and the chat panel on the right. Two tiles are blurred." src="assets/hud.png" width="100%">
 
@@ -106,7 +106,7 @@ Recorded demos come next: the consent check, a cited answer from the live web, c
 
 ## More from the founder
 
-Hello, and thank you for stopping by. I'm Mahesh Muppasani, a generative AI engineer, and Matali is the assistant I design and build on my own.
+Hello, and thank you for stopping by. I'm Mahesh Muppasani, the founder and developer of Matali.
 
 Most AI assistants can talk about your work. Few can be trusted to do it. They forget you between conversations, and when they do act, you cannot tell what they will do without asking. I built Matali to close those three gaps: tools that act, a memory that lasts, and consent you can count on.
 
