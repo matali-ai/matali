@@ -110,10 +110,10 @@ Hello, and thank you for stopping by. I'm Mahesh Muppasani, the founder and deve
 
 Most AI assistants can talk about your work. Few can be trusted to do it. They forget you between conversations, and when they do act, you cannot tell what they will do without asking. I built Matali to close those three gaps: tools that act, a memory that lasts, and consent you can count on.
 
-I wanted an assistant I could hand real work to and still know, before it happens, what it will do in my name. That is the whole idea, and it is in the tagline: Matali drives, you stay in command.
+I wanted an assistant I could hand real work to and still know, before it happens, what it will do in my name. That is the whole idea, and it is in the tagline: Matali does the work, you stay in command.
 
 If you are hiring for agentic AI, or building something like this, I would like to talk: [LinkedIn](https://www.linkedin.com/in/mahesh-muppasani/) · [maheshlabs.com](https://maheshlabs.com)
 
 ---
 
-<sub>Matali drives. You stay in command. · © 2026 Mahesh Muppasani. All rights reserved.</sub>
+<sub>Matali does the work. You stay in command. · © 2026 Mahesh Muppasani. All rights reserved.</sub>
