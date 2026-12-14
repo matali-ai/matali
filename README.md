@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-parchment.png">
-  <img alt="Matali: your autonomous personal AI assistant, by voice or chat." src="assets/banner-night.png" width="100%">
+  <img alt="Matali: your autonomous personal AI assistant, by voice or chat." src="assets/banner-parchment.png" width="100%">
 </picture>
 
 # Matali
