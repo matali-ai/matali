@@ -26,12 +26,12 @@ You speak or type. Matali does the work, and shows you each step it took.
 | **Find what your documents say** | Searches the documents you gave it and answers from the passages it finds, with the file, page and section of each. | "What does the handbook say about the airlock procedure?" |
 | **Keep your files in one place** | A shared folder on your machine, and a permanent library of every upload and every file it delivers. | "Save that as a markdown file." |
 | **Stop repeating yourself** | Keeps facts and preferences across conversations, and saves anything you ask it to remember at once. | "Remember that I prefer window seats." |
-| **Work in the apps you already use** | Connects to any app that speaks the Model Context Protocol. Seventeen well-known apps are listed ready to connect. | "List my boards." |
+| **Work in the apps you already use** | Connects to any app through the Model Context Protocol (MCP). Well-known apps are listed, ready to connect. | "List my boards." |
 | **Get mail sent** | Works with your mail through Google's own Gmail server, attachments included. Sending always asks first. | "Send Sarah a note that the invoice is approved." |
 | **Have routine work done for you** | Follows standing instructions on a schedule or when mail arrives, and sends you a short reply with the full report folded under it. | "Brief me every weekday at 8." |
 | **Be reminded** | Waits in the background and tells you when the time comes. | "Remind me in 20 minutes to call the bank." |
-| **Keep your hands free** | Say the wake word and speak. It answers aloud, stops when you talk over it, and keeps listening for seven seconds after each reply. | "Hey Matali, am I all set for tomorrow?" |
-| **Choose the brain** | Ten Claude and Gemini models, switched in the picker or by asking, with a backup that takes over when a provider fails. | "Switch to Opus." |
+| **Keep your hands free** | Say the wake word and speak. It answers aloud, stops when you talk over it, and keeps listening for a moment after each reply. | "Hey Matali, am I all set for tomorrow?" |
+| **Choose the brain** | Claude and Gemini models, switched in the picker or by asking, with a backup that takes over when a provider fails. | "Switch to Opus." |
 
 <table>
   <tr>
