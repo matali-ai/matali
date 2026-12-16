@@ -35,11 +35,11 @@ You speak or type. Matali does the work, and shows you each step it took.
 
 <table>
   <tr>
-    <td width="50%"><img alt="A question about the latest Python release, answered after one web search in 2.7 seconds, with python.org shown as a numbered source." src="assets/web-answer.png" width="100%"></td>
-    <td width="50%"><img alt="A request for a Fibonacci script: one step in 0.8 seconds, and a terminal block marked Exit 0 showing the script as it was written and run." src="assets/terminal.png" width="100%"></td>
+    <td width="50%"><img alt="A question about the latest Python release, answered after one web search, with python.org shown as a numbered source." src="assets/web-answer.png" width="100%"></td>
+    <td width="50%"><img alt="A request for a Fibonacci script: one step, and a terminal block marked Exit 0 showing the script as it was written and run." src="assets/terminal.png" width="100%"></td>
   </tr>
   <tr>
-    <td valign="top"><sub>An answer you can check: one search, 2.7 seconds, and the page it came from.</sub></td>
+    <td valign="top"><sub>An answer you can check: one search, and the page it came from.</sub></td>
     <td valign="top"><sub>A job done on a computer: the script written and run, with its output in the chat.</sub></td>
   </tr>
 </table>
