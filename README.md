@@ -10,8 +10,6 @@
 
 Matali is an autonomous personal AI assistant that works on your behalf while you stay in command.
 
-<img alt="The Matali HUD in a test conversation: the ring in the centre, live tiles around it and the chat panel on the right. Two tiles are blurred." src="assets/hud.png" width="100%">
-
 **On this page:** [What you can achieve with Matali](#what-you-can-achieve-with-matali) · [The command stays yours](#the-command-stays-yours) · [What Matali cannot do](#what-matali-cannot-do) · [What stays on the machine](#what-stays-on-the-machine) · [What is next](#what-is-next) · [More from the founder](#more-from-the-founder)
 
 ## What you can achieve with Matali
@@ -33,24 +31,11 @@ You speak or type. Matali does the work, and shows you each step it took.
 | **Keep your hands free** | Say the wake word and speak. It answers aloud, stops when you talk over it, and keeps listening for a moment after each reply. | "Hey Matali, am I all set for tomorrow?" |
 | **Choose the brain** | Claude and Gemini models, switched in the picker or by asking, with a backup that takes over when a provider fails. | "Switch to Opus." |
 
-<table>
-  <tr>
-    <td width="50%"><img alt="A question about the latest Python release, answered after one web search, with python.org shown as a numbered source." src="assets/web-answer.png" width="100%"></td>
-    <td width="50%"><img alt="A request for a Fibonacci script: one step, and a terminal block marked Exit 0 showing the script as it was written and run." src="assets/terminal.png" width="100%"></td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>An answer you can check: one search, and the page it came from.</sub></td>
-    <td valign="top"><sub>A job done on a computer: the script written and run, with its output in the chat.</sub></td>
-  </tr>
-</table>
-
 ## The command stays yours
 
 Matali acts on its own only where you have said it may. Everything else waits for your yes.
 
 **You decide, tool by tool.** Each tool of each connected app has one setting: **Always allow**, **Needs approval** or **Blocked**. Read-only tools start as Always allow. Every tool that changes something starts as Needs approval. You can move any tool to any of the three, and nothing else decides whether Matali asks.
-
-<img alt="Google Calendar's nine tools in the Tools window. The five read-only tools are set to Always allow and the four that change something are set to Needs approval." src="assets/consent-settings.png" width="100%">
 
 **Some things always ask.** Whatever your settings, Matali asks first:
 
@@ -64,8 +49,6 @@ Matali acts on its own only where you have said it may. Everything else waits fo
 1. **A request is never approval of the card it creates.** Words can only approve a card that was already on your screen when you wrote them.
 2. **A filler is not a yes.** "ok", "yep" and "hmm ok" are refused as approval, and Matali asks one plain question: yes or no?
 3. **What runs is what was shown.** The card stores the action. Changing it makes a new card that waits again.
-
-<img alt="Left: a request to delete a file raises an approval card, and the reply 'yep' is refused with a request for a clearer yes. Right: 'yes, delete it' turns the card to Approved and the file is removed." src="assets/consent-yep.png" width="100%">
 
 **Once means once.** An approved action runs at most once. A double click, two browser windows, or a click plus a spoken yes cannot run it twice.
 
