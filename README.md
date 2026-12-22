@@ -1,14 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-parchment.png">
-  <img alt="Matali: your autonomous personal AI assistant, by voice or chat." src="assets/banner-parchment.png" width="100%">
+  <img alt="Matali: your voice-first AI assistant" src="assets/banner-parchment.png" width="100%">
 </picture>
 
 # Matali
 
-**A personal AI assistant you can hand real work to.**
+Matali is a voice-first AI assistant. It does the work. You stay in command.
 
-Matali is an autonomous personal AI assistant that works on your behalf while you stay in command.
+Talk to it, or type when you prefer. It is a personal assistant that acts in the apps you connect, writes and runs code in its own sandboxed computer, remembers what matters and works autonomously through schedules and automations. Anything you have not allowed waits for your yes.
 
 **On this page:** [What you can achieve with Matali](#what-you-can-achieve-with-matali) · [The command stays yours](#the-command-stays-yours) · [What Matali cannot do](#what-matali-cannot-do) · [What stays on the machine](#what-stays-on-the-machine) · [What is next](#what-is-next) · [More from the founder](#more-from-the-founder)
 
@@ -93,7 +93,7 @@ Hello, and thank you for stopping by. I'm Mahesh Muppasani, the founder and deve
 
 Most AI assistants can talk about your work. Few can be trusted to do it. They forget you between conversations, and when they do act, you cannot tell what they will do without asking. I built Matali to close those three gaps: tools that act, a memory that lasts, and consent you can count on.
 
-I wanted an assistant I could hand real work to and still know, before it happens, what it will do in my name. That is the whole idea, and it is in the tagline: Matali does the work, you stay in command.
+I wanted an assistant I could hand real work to and still know, before it happens, what it will do in my name. That is the whole idea: Matali does the work, and you stay in command.
 
 If you are hiring for agentic AI, or building something like this, I would like to talk: [LinkedIn](https://www.linkedin.com/in/mahesh-muppasani/) · [maheshlabs.com](https://maheshlabs.com)
 
